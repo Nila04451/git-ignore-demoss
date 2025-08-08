@@ -1,0 +1,4 @@
+*.log
+log/
+git add .gitignore
+git commit -m "Added .gitignore to ignore .log files and log folder"
